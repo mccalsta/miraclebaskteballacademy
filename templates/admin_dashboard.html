@@ -1,0 +1,4 @@
+{% extends 'base.html'%}{% block content %}
+<table><tr><th>ID</th><th>Name</th><th>Parent</th><th>Phone</th></tr>
+{% for r in regs %}<tr><td>{{r.id}}</td><td>{{r.player_name}}</td><td>{{r.parent_name}}</td><td>{{r.phone}}</td></tr>{% endfor %}
+</table>{% endblock %}

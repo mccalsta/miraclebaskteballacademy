@@ -1,0 +1,11 @@
+{% extends 'base.html'%}{% block content %}
+<h3>Player Profile</h3>
+<p>ID: {{r.id}}</p>
+<p>Name: {{r.player_name}}</p>
+<p>Parent: {{r.parent_name}}</p>
+<p>Phone: {{r.phone}}</p>
+<p>Gender: {{r.gender}}</p>
+<p>City: {{r.city}}</p>
+<p>Medical: {{r.medical}}</p>
+<a class=btn href='/receipt/{{r.id}}'>Download Receipt</a>
+{% endblock %}

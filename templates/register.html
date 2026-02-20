@@ -1,0 +1,10 @@
+{% extends 'base.html'%}{% block content %}
+<form method=post>
+<input name=player_name placeholder='Player Name' required>
+<input name=parent_name placeholder='Parent/Guardian Name' required>
+<input name=phone placeholder='Phone' required>
+<select name=gender><option>Male</option><option>Female</option></select>
+<input name=city placeholder='City'>
+<textarea name=medical placeholder='Medical conditions'></textarea>
+<button class=btn>Submit</button>
+</form>{% endblock %}
